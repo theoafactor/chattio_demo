@@ -10,3 +10,14 @@ jobs:
             - name: "first step"
               run: |
                 echo "Testing the pipeline workflow"
+            
+            - name: "List the directory 1"
+              run: |
+                ls
+
+            - name: "Checkout into the root directory"
+              uses: actions/checkout@v4
+
+            - name: "List the directory 2"
+              run: |
+                ls
